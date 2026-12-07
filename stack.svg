@@ -1,86 +1,111 @@
-<svg width="900" height="245" viewBox="0 0 900 245" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="900" height="390" viewBox="0 0 900 390" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <style>
       .sec-title { font: 600 13px 'SFMono-Regular', Consolas, monospace; fill: #8B949E; letter-spacing: 1.5px; }
-      .col-title { font: 700 15px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #F0F6FC; }
+      .card-title { font: 700 16px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #F0F6FC; }
+      .card-sub { font: 400 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #8B949E; }
       .pill-txt { font: 500 12px 'SFMono-Regular', Consolas, monospace; fill: #C9D1D9; }
     </style>
   </defs>
 
-  <text x="4" y="18" class="sec-title">ENGINEERING &amp; SECURITY MATRIX</text>
+  <text x="4" y="18" class="sec-title">TECHNICAL ARCHITECTURE &amp; STACK</text>
 
   
-  <rect x="0" y="32" width="288" height="210" rx="14" fill="#0D1117" stroke="#30363D" />
-  <rect x="0" y="32" width="288" height="3" rx="1.5" fill="#0EA5E9" />
-  <text x="20" y="64" class="col-title">Cybersecurity &amp; Privacy</text>
+  <rect x="0" y="32" width="440" height="170" rx="14" fill="#0D1117" stroke="#30363D" />
+  <rect x="0" y="32" width="440" height="3" rx="1.5" fill="#0EA5E9" />
+  <text x="22" y="64" class="card-title">Cybersecurity &amp; Privacy</text>
+  <text x="22" y="82" class="card-sub">Offensive security, forensics &amp; zero-knowledge encryption</text>
 
-  <rect x="20" y="82" width="175" height="28" rx="7" fill="#161B22" stroke="#30363D" />
-  <text x="32" y="100" class="pill-txt">Web App Security</text>
+  <rect x="22" y="98" width="150" height="28" rx="7" fill="#161B22" stroke="#30363D" />
+  <text x="34" y="116" class="pill-txt">Web App Security</text>
 
-  <rect x="20" y="118" width="142" height="28" rx="7" fill="#161B22" stroke="#30363D" />
-  <text x="32" y="136" class="pill-txt">Cloud Security</text>
+  <rect x="180" y="98" width="130" height="28" rx="7" fill="#161B22" stroke="#30363D" />
+  <text x="192" y="116" class="pill-txt">Cloud Security</text>
 
-  <rect x="170" y="118" width="98" height="28" rx="7" fill="#161B22" stroke="#30363D" />
-  <text x="182" y="136" class="pill-txt">Forensics</text>
+  <rect x="318" y="98" width="100" height="28" rx="7" fill="#161B22" stroke="#30363D" />
+  <text x="330" y="116" class="pill-txt">Forensics</text>
 
-  <rect x="20" y="154" width="112" height="28" rx="7" fill="#161B22" stroke="#30363D" />
-  <text x="32" y="172" class="pill-txt">AES-256</text>
+  <rect x="22" y="134" width="135" height="28" rx="7" fill="#161B22" stroke="#30363D" />
+  <text x="34" y="152" class="pill-txt">Ethical Hacking</text>
 
-  <rect x="140" y="154" width="128" height="28" rx="7" fill="#161B22" stroke="#30363D" />
-  <text x="152" y="172" class="pill-txt">Zero-BYOS</text>
+  <rect x="165" y="134" width="100" height="28" rx="7" fill="#161B22" stroke="#30363D" />
+  <text x="177" y="152" class="pill-txt">AES-256</text>
 
-  <rect x="20" y="190" width="148" height="28" rx="7" fill="#161B22" stroke="#30363D" />
-  <text x="32" y="208" class="pill-txt">Pop!_OS Linux</text>
-
-  
-  <rect x="306" y="32" width="288" height="210" rx="14" fill="#0D1117" stroke="#30363D" />
-  <rect x="306" y="32" width="288" height="3" rx="1.5" fill="#6366F1" />
-  <text x="326" y="64" class="col-title">Web &amp; Mobile</text>
-
-  <rect x="326" y="82" width="102" height="28" rx="7" fill="#161B22" stroke="#30363D" />
-  <text x="338" y="100" class="pill-txt">React.js</text>
-
-  <rect x="436" y="82" width="70" height="28" rx="7" fill="#161B22" stroke="#30363D" />
-  <text x="448" y="100" class="pill-txt">Vite</text>
-
-  <rect x="326" y="118" width="128" height="28" rx="7" fill="#161B22" stroke="#30363D" />
-  <text x="338" y="136" class="pill-txt">Tailwind CSS</text>
-
-  <rect x="462" y="118" width="112" height="28" rx="7" fill="#161B22" stroke="#30363D" />
-  <text x="474" y="136" class="pill-txt">Framer</text>
-
-  <rect x="326" y="154" width="160" height="28" rx="7" fill="#161B22" stroke="#30363D" />
-  <text x="338" y="172" class="pill-txt">Capacitor Android</text>
-
-  <rect x="326" y="190" width="112" height="28" rx="7" fill="#161B22" stroke="#30363D" />
-  <text x="338" y="208" class="pill-txt">JavaScript</text>
-
-  <rect x="446" y="190" width="76" height="28" rx="7" fill="#161B22" stroke="#30363D" />
-  <text x="458" y="208" class="pill-txt">Java</text>
+  <rect x="273" y="134" width="145" height="28" rx="7" fill="#161B22" stroke="#30363D" />
+  <text x="285" y="152" class="pill-txt">Zero-Server BYOS</text>
 
   
-  <rect x="612" y="32" width="288" height="210" rx="14" fill="#0D1117" stroke="#30363D" />
-  <rect x="612" y="32" width="288" height="3" rx="1.5" fill="#10B981" />
-  <text x="632" y="64" class="col-title">Cloud, Backend &amp; AI</text>
+  <rect x="460" y="32" width="440" height="170" rx="14" fill="#0D1117" stroke="#30363D" />
+  <rect x="460" y="32" width="440" height="3" rx="1.5" fill="#6366F1" />
+  <text x="482" y="64" class="card-title">Web &amp; Mobile Engineering</text>
+  <text x="482" y="82" class="card-sub">Offline-first PWAs, native Android builds &amp; modern UI</text>
 
-  <rect x="632" y="82" width="110" height="28" rx="7" fill="#161B22" stroke="#30363D" />
-  <text x="644" y="100" class="pill-txt">Firebase</text>
+  <rect x="482" y="98" width="94" height="28" rx="7" fill="#161B22" stroke="#30363D" />
+  <text x="494" y="116" class="pill-txt">React.js</text>
 
-  <rect x="750" y="82" width="90" height="28" rx="7" fill="#161B22" stroke="#30363D" />
-  <text x="762" y="100" class="pill-txt">Vercel</text>
+  <rect x="584" y="98" width="66" height="28" rx="7" fill="#161B22" stroke="#30363D" />
+  <text x="596" y="116" class="pill-txt">Vite</text>
 
-  <rect x="632" y="118" width="185" height="28" rx="7" fill="#161B22" stroke="#30363D" />
-  <text x="644" y="136" class="pill-txt">Cloudflare Workers</text>
+  <rect x="658" y="98" width="118" height="28" rx="7" fill="#161B22" stroke="#30363D" />
+  <text x="670" y="116" class="pill-txt">Tailwind CSS</text>
 
-  <rect x="632" y="154" width="122" height="28" rx="7" fill="#161B22" stroke="#30363D" />
-  <text x="644" y="172" class="pill-txt">Gemini API</text>
+  <rect x="784" y="98" width="94" height="28" rx="7" fill="#161B22" stroke="#30363D" />
+  <text x="796" y="116" class="pill-txt">Framer</text>
 
-  <rect x="762" y="154" width="102" height="28" rx="7" fill="#161B22" stroke="#30363D" />
-  <text x="774" y="172" class="pill-txt">Groq AI</text>
+  <rect x="482" y="134" width="146" height="28" rx="7" fill="#161B22" stroke="#30363D" />
+  <text x="494" y="152" class="pill-txt">Capacitor Android</text>
 
-  <rect x="632" y="190" width="112" height="28" rx="7" fill="#161B22" stroke="#30363D" />
-  <text x="644" y="208" class="pill-txt">Cashfree</text>
+  <rect x="636" y="134" width="104" height="28" rx="7" fill="#161B22" stroke="#30363D" />
+  <text x="648" y="152" class="pill-txt">JavaScript</text>
 
-  <rect x="752" y="190" width="112" height="28" rx="7" fill="#161B22" stroke="#30363D" />
-  <text x="764" y="208" class="pill-txt">Firestore</text>
+  <rect x="748" y="134" width="72" height="28" rx="7" fill="#161B22" stroke="#30363D" />
+  <text x="760" y="152" class="pill-txt">Java</text>
+
+  
+  <rect x="0" y="218" width="440" height="170" rx="14" fill="#0D1117" stroke="#30363D" />
+  <rect x="0" y="218" width="440" height="3" rx="1.5" fill="#10B981" />
+  <text x="22" y="250" class="card-title">Cloud, Backend &amp; Edge</text>
+  <text x="22" y="268" class="card-sub">Serverless edge workers, real-time DBs &amp; auth systems</text>
+
+  <rect x="22" y="284" width="100" height="28" rx="7" fill="#161B22" stroke="#30363D" />
+  <text x="34" y="302" class="pill-txt">Firebase</text>
+
+  <rect x="130" y="284" width="105" height="28" rx="7" fill="#161B22" stroke="#30363D" />
+  <text x="142" y="302" class="pill-txt">Firestore</text>
+
+  <rect x="243" y="284" width="175" height="28" rx="7" fill="#161B22" stroke="#30363D" />
+  <text x="255" y="302" class="pill-txt">Cloudflare Workers</text>
+
+  <rect x="22" y="320" width="84" height="28" rx="7" fill="#161B22" stroke="#30363D" />
+  <text x="34" y="338" class="pill-txt">Vercel</text>
+
+  <rect x="114" y="320" width="110" height="28" rx="7" fill="#161B22" stroke="#30363D" />
+  <text x="126" y="338" class="pill-txt">REST APIs</text>
+
+  <rect x="232" y="320" width="130" height="28" rx="7" fill="#161B22" stroke="#30363D" />
+  <text x="244" y="338" class="pill-txt">RBAC Systems</text>
+
+  
+  <rect x="460" y="218" width="440" height="170" rx="14" fill="#0D1117" stroke="#30363D" />
+  <rect x="460" y="218" width="440" height="3" rx="1.5" fill="#F59E0B" />
+  <text x="482" y="250" class="card-title">AI, Systems &amp; Tooling</text>
+  <text x="482" y="268" class="card-sub">LLM integrations, Linux workflows &amp; developer tooling</text>
+
+  <rect x="482" y="284" width="112" height="28" rx="7" fill="#161B22" stroke="#30363D" />
+  <text x="494" y="302" class="pill-txt">Gemini API</text>
+
+  <rect x="602" y="284" width="96" height="28" rx="7" fill="#161B22" stroke="#30363D" />
+  <text x="614" y="302" class="pill-txt">Groq AI</text>
+
+  <rect x="706" y="284" width="142" height="28" rx="7" fill="#161B22" stroke="#30363D" />
+  <text x="718" y="302" class="pill-txt">Pop!_OS Linux</text>
+
+  <rect x="482" y="320" width="116" height="28" rx="7" fill="#161B22" stroke="#30363D" />
+  <text x="494" y="338" class="pill-txt">Git &amp; GitHub</text>
+
+  <rect x="606" y="320" width="115" height="28" rx="7" fill="#161B22" stroke="#30363D" />
+  <text x="618" y="338" class="pill-txt">OCR &amp; Indexing</text>
+
+  <rect x="729" y="320" width="118" height="28" rx="7" fill="#161B22" stroke="#30363D" />
+  <text x="741" y="338" class="pill-txt">Bash / CLI</text>
 </svg>
