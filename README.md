@@ -70,6 +70,4 @@
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=chitranshu87&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub Streak" />
-  <br /><br />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=chitranshu87&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Activity Graph" width="95%" />
 </div>
