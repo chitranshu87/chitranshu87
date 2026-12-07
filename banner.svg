@@ -1,0 +1,48 @@
+<svg width="900" height="240" viewBox="0 0 900 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#30363D" opacity="0.6" />
+    </pattern>
+    <linearGradient id="accent" x1="0" y1="0" x2="900" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.18" />
+      <stop offset="50%" stop-color="#0D1117" stop-opacity="0" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.15" />
+    </linearGradient>
+    <style>
+      .title { font: 700 36px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #F0F6FC; letter-spacing: -0.5px; }
+      .sub { font: 400 16px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #8B949E; }
+      .tag { font: 600 12px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #C9D1D9; }
+      .pill-text { font: 500 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #38BDF8; }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      .dot { animation: pulse 2s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  
+  <rect width="900" height="240" rx="16" fill="#0D1117" />
+  <rect width="900" height="240" rx="16" fill="url(#grid)" />
+  <rect width="900" height="240" rx="16" fill="url(#accent)" />
+  <rect x="0.5" y="0.5" width="899" height="239" rx="15.5" stroke="#30363D" />
+
+  
+  <rect x="44" y="34" width="248" height="28" rx="14" fill="#0EA5E9" fill-opacity="0.1" stroke="#0EA5E9" stroke-opacity="0.3" />
+  <circle cx="62" cy="48" r="4" fill="#38BDF8" class="dot" />
+  <text x="74" y="52" class="pill-text">Founder &amp; CEO @ DefensoTech</text>
+
+  
+  <text x="44" y="116" class="title">Chitranshu</text>
+  <text x="44" y="146" class="sub">Cybersecurity Specialist &amp; Systems Architect — building offline-first, zero-knowledge tech.</text>
+
+  
+  <rect x="44" y="176" width="160" height="30" rx="8" fill="#161B22" stroke="#30363D" />
+  <text x="60" y="195" class="tag">AES-256 / BYOS</text>
+
+  <rect x="216" y="176" width="185" height="30" rx="8" fill="#161B22" stroke="#30363D" />
+  <text x="232" y="195" class="tag">Web &amp; Cloud Security</text>
+
+  <rect x="413" y="176" width="175" height="30" rx="8" fill="#161B22" stroke="#30363D" />
+  <text x="429" y="195" class="tag">Full-Stack &amp; Android</text>
+
+  <rect x="600" y="176" width="165" height="30" rx="8" fill="#161B22" stroke="#30363D" />
+  <text x="616" y="195" class="tag">DPIIT-Recognised</text>
+</svg>
